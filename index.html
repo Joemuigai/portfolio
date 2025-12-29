@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary Meta Tags -->
+    <title>Vue Enterprise Starter - Production-Ready Vue 3 Template</title>
+    <meta name="title" content="Vue Enterprise Starter - Production-Ready Vue 3 Template" />
+    <meta
+      name="description"
+      content="A production-ready Vue 3 enterprise starter template with TypeScript, Vite, Pinia, TanStack Query, shadcn-vue, and Tailwind CSS. Build modern web applications faster."
+    />
+    <meta
+      name="keywords"
+      content="Vue.js, Vue 3, TypeScript, Vite, Tailwind CSS, Enterprise, Starter Template, Web Development"
+    />
+    <meta name="author" content="Vue Enterprise Starter" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Facebook - URLs updated dynamically or at deploy -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Vue Enterprise Starter - Production-Ready Vue 3 Template" />
+    <meta
+      property="og:description"
+      content="A production-ready Vue 3 enterprise starter template with TypeScript, Vite, Pinia, TanStack Query, shadcn-vue, and Tailwind CSS."
+    />
+    <meta property="og:image" content="/og-image.png" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta
+      property="twitter:title"
+      content="Vue Enterprise Starter - Production-Ready Vue 3 Template"
+    />
+    <meta
+      property="twitter:description"
+      content="A production-ready Vue 3 enterprise starter template with TypeScript, Vite, Pinia, TanStack Query, shadcn-vue, and Tailwind CSS."
+    />
+    <meta property="twitter:image" content="/og-image.png" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)" />
+
+    <!-- Critical CSS to prevent CLS - reserve space for app shell -->
+    <style>
+      /* Prevent FOUC and layout shift */
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+      }
+      #app {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+      /* Skeleton for initial load - prevents CLS */
+      #app:empty::before {
+        content: '';
+        display: block;
+        height: 64px; /* navbar height */
+        background: linear-gradient(90deg, #f3f4f6 25%, #e5e7eb 50%, #f3f4f6 75%);
+        background-size: 200% 100%;
+        animation: shimmer 1.5s infinite;
+      }
+      @keyframes shimmer {
+        0% {
+          background-position: 200% 0;
+        }
+        100% {
+          background-position: -200% 0;
+        }
+      }
+      @media (prefers-color-scheme: dark) {
+        #app:empty::before {
+          background: linear-gradient(90deg, #1f2937 25%, #374151 50%, #1f2937 75%);
+          background-size: 200% 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

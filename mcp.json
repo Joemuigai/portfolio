@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json.schemastore.org/mcp-config",
+  "mcpServers": {
+    "vue-docs": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/mcp-server-fetch"],
+      "env": {}
+    },
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/context7-mcp"],
+      "env": {}
+    }
+  },
+  "documentation": {
+    "sources": [
+      {
+        "name": "Vue 3",
+        "url": "https://vuejs.org/guide/",
+        "version": "3.5"
+      },
+      {
+        "name": "Vite",
+        "url": "https://vite.dev/guide/",
+        "version": "6.x"
+      },
+      {
+        "name": "Pinia",
+        "url": "https://pinia.vuejs.org/core-concepts/",
+        "version": "2.x"
+      },
+      {
+        "name": "Vue Router",
+        "url": "https://router.vuejs.org/guide/",
+        "version": "4.x"
+      },
+      {
+        "name": "TanStack Query Vue",
+        "url": "https://tanstack.com/query/latest/docs/vue/overview",
+        "version": "5.x"
+      },
+      {
+        "name": "shadcn-vue",
+        "url": "https://www.shadcn-vue.com/docs",
+        "version": "latest"
+      },
+      {
+        "name": "Tailwind CSS",
+        "url": "https://tailwindcss.com/docs",
+        "version": "4.x"
+      },
+      {
+        "name": "VueUse",
+        "url": "https://vueuse.org/functions.html",
+        "version": "12.x"
+      },
+      {
+        "name": "Vee-Validate",
+        "url": "https://vee-validate.logaretm.com/v4/guide/overview",
+        "version": "4.x"
+      },
+      {
+        "name": "Zod",
+        "url": "https://zod.dev/?id=introduction",
+        "version": "3.x"
+      },
+      {
+        "name": "Vitest",
+        "url": "https://vitest.dev/guide/",
+        "version": "3.x"
+      },
+      {
+        "name": "Playwright",
+        "url": "https://playwright.dev/docs/intro",
+        "version": "latest"
+      },
+      {
+        "name": "MSW (Mock Service Worker)",
+        "url": "https://mswjs.io/docs/getting-started",
+        "version": "2.x"
+      },
+      {
+        "name": "Sentry Vue",
+        "url": "https://docs.sentry.io/platforms/javascript/guides/vue/",
+        "version": "latest"
+      },
+      {
+        "name": "Axios",
+        "url": "https://axios-http.com/docs/intro",
+        "version": "1.x"
+      },
+      {
+        "name": "Vite PWA",
+        "url": "https://vite-pwa-org.netlify.app/guide/",
+        "version": "latest"
+      }
+    ],
+    "usage": "Reference these URLs when implementing features to ensure latest API usage"
+  }
+}
