@@ -8,7 +8,7 @@ const publicRoutes: RouteRecordRaw[] = [
     path: '/',
     name: 'home',
     component: () => import('@/views/public/HomeView.vue'),
-    meta: { title: 'Home', layout: 'public' },
+    meta: { title: 'Home', layout: 'blank' },
   },
   {
     path: '/about',

@@ -1,9 +1,9 @@
 <script setup lang="ts">
+import { AuthLayout, BlankLayout, DashboardLayout, PublicLayout } from '@/components/layout'
+import { Toaster } from '@/components/ui/sonner'
+import type { RouteMeta } from '@/types/router'
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
-import { Toaster } from '@/components/ui/sonner'
-import { PublicLayout, AuthLayout, DashboardLayout } from '@/components/layout'
-import type { RouteMeta } from '@/types/router'
 
 const route = useRoute()
 
@@ -14,6 +14,8 @@ const layout = computed(() => {
       return AuthLayout
     case 'dashboard':
       return DashboardLayout
+    case 'blank':
+      return BlankLayout
     case 'public':
     default:
       return PublicLayout
@@ -27,5 +29,5 @@ const layout = computed(() => {
       <RouterView />
     </template>
   </component>
-  <Toaster />
+  <Toaster position="top-right" :toast-options="{ style: { zIndex: 99999 } }" />
 </template>

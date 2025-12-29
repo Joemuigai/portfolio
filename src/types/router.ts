@@ -1,5 +1,5 @@
-import type { RouteLocationNormalized } from 'vue-router'
 import type { Permission, Role } from '@/config/permissions'
+import type { RouteLocationNormalized } from 'vue-router'
 
 /**
  * Extended route meta with auth and permissions
@@ -33,7 +33,7 @@ export interface RouteMeta {
   /**
    * Layout to use for this route
    */
-  layout?: 'public' | 'auth' | 'dashboard'
+  layout?: 'public' | 'auth' | 'dashboard' | 'blank'
 }
 
 /**
